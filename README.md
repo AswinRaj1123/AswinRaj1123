@@ -1,173 +1,57 @@
-<div align="center">
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Aswin Raj</h1>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,5,30&height=230&section=header&text=Aswin%20Raj&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20AI%20%26%20Full-Stack&descAlignY=60&descAlign=50" width="100%" />
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-<a href="https://github.com/AswinRaj1123">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&width=850&height=90&lines=Final+year+CSE+student+%C2%B7+Software+Engineer;Python+%C2%B7+Java+%C2%B7+React+%C2%B7+AI%2FML;Building+scalable+web+apps+and+intelligent+systems" alt="Typing SVG" />
-</a>
+## 📌 About Me
+- 💡 <em>✏️ A sentence about you and what you do.</em>
 
-<br/>
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=aswinraj1123"><img src="https://www.gitskins.com/api/section/stats?username=aswinraj1123&theme=github-dark&mode=dark" alt="aswinraj1123's GitHub Stats" width="49%" /></a>
+  <img src="https://streak-stats.demolab.com/?user=aswinraj1123&theme=nightowl&hide_border=true&cache_seconds=86400" alt="aswinraj1123's GitHub Streak" width="49%" />
+</p>
 
-<a href="https://aswin-raj.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-aswin--raj.netlify.app-0EA5E9?style=for-the-badge&logo=netlify&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/aswin-raj-cbe"><img src="https://img.shields.io/badge/LinkedIn-aswin--raj--cbe-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:aswinraj868@gmail.com"><img src="https://img.shields.io/badge/Email-aswinraj868%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="tel:+918682028606"><img src="https://img.shields.io/badge/Phone-%2B91%208682028606-22C55E?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=aswinraj1123&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=aswinraj1123&theme=github-dark&mode=dark" alt="Aswin Raj's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=aswinraj1123&theme=github-dark&mode=dark" alt="aswinraj1123's Activity Graph" />
+</p>
 
-</div>
+## 🛠️ Languages & Tools
 
-<br/>
+> ## Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,5&height=50&text=About%20Me&fontSize=22&fontColor=ffffff&fontAlign=5&fontAlignY=65&animation=fadeIn" width="100%" />
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
-<table>
-<tr>
-<td>
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
 
-Final year Computer Science student and Software Engineer skilled in **Python, C/C++, Java, JavaScript** and **AI/ML**, with hands-on experience in **distributed systems, cloud computing, and full-stack development**.
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
-- Built a **99.6%-accurate LSTM-based intrusion detection model**
-- Developed scalable web apps handling **terabyte-scale data**
-- Passionate about **machine learning, large-scale systems, and open-source technologies**
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
 
-</td>
-</tr>
-</table>
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,5&height=50&text=Education&fontSize=22&fontColor=ffffff&fontAlign=5&fontAlignY=65&animation=fadeIn" width="100%" />
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
-| Degree | Institution | Period | CGPA |
-|:--|:--|:--|:--:|
-| **BE, Computer Science & Engineering** | INFO Institute of Engineering, Coimbatore, TN | Nov 2022 – Jun 2026 | **7.30** |
-| **Higher Secondary** | Coimbatore Public School, Coimbatore, TN | Jun 2021 – Mar 2022 | **6.26** |
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,5&height=50&text=Experience&fontSize=22&fontColor=ffffff&fontAlign=5&fontAlignY=65&animation=fadeIn" width="100%" />
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### Web Developer Intern
-**INVENTKART INDIA PVT. LTD** · *Sep – Dec 2024 · Remote*
-
-- Designed an employee management portal that improved HR efficiency by **20%**
-- Built and integrated RESTful APIs for backend communication
-- Created Node.js APIs that improved data processing efficiency by **30%**
-- Worked with ML teams to curate and validate datasets for internal tools
-
-</td>
-<td width="50%" valign="top">
-
-### Python Developer
-**CODECLAUSE** · *Dec 2023 – Jan 2024 · Remote*
-
-- Developed a **Music Player** application using Python and Tkinter
-- Built a **Text Editor** with file handling and undo functionality
-
-</td>
-</tr>
-</table>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,5&height=50&text=Technical%20Skills&fontSize=22&fontColor=ffffff&fontAlign=5&fontAlignY=65&animation=fadeIn" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=aswinraj1123&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=aswinraj1123&theme=github-dark&mode=dark" />
+  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=aswinraj1123&theme=github-dark&mode=dark" />
+</picture>
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,kotlin,html,css,react,nodejs,tailwind,express,flask,fastapi,mongodb,postgres,firebase,git,vscode,jupyter,androidstudio,flutter,linux,aws,gcp,kubernetes" />
-
+  <!---->
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,5&height=50&text=Featured%20Projects&fontSize=22&fontColor=ffffff&fontAlign=5&fontAlignY=65&animation=fadeIn" width="100%" />
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### INFEST 2K25
-**Technical Festival Website**
-
-`React` `Node.js` `Python` `MongoDB` `TailwindCSS` `Razorpay`
-
-- Full-stack festival site with event registration and user interaction
-- Integrated **Razorpay** for payments, reducing failure rates by **15%**
-- Context API for state management and React Router for navigation
-
-</td>
-<td width="50%" valign="top">
-
-### Employee Management System
-**HR Management Platform**
-
-`Node.js` `Express.js` `MongoDB` `React` `JWT`
-
-- Task tracking, employee records, and authentication
-- Role-based access control (**RBAC**) with JWT authentication
-- Optimized NoSQL schema that reduced redundant data storage
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### Snack Squad
-**Snack Ordering & Delivery App**
-
-`Java` `Kotlin` `Android Studio` `Jetpack Compose`
-
-- Modern e-commerce app built with Jetpack Compose
-- Cart management and streamlined checkout
-- Responsive UI with efficient backend integration
-
-</td>
-<td width="50%" valign="top">
-
-### Android Accident & Alarm System
-**Emergency Response App**
-
-`Java` `JavaFX` `HTML` `CSS` `JavaScript`
-
-- Real-time GPS tracking for emergency response
-- Robust encryption protocols for privacy and security
-
-</td>
-</tr>
-</table>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,5&height=50&text=GitHub%20Stats&fontSize=22&fontColor=ffffff&fontAlign=5&fontAlignY=65&animation=fadeIn" width="100%" />
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=AswinRaj1123&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AswinRaj1123&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,5&height=50&text=Certifications%20%26%20Accomplishments&fontSize=22&fontColor=ffffff&fontAlign=5&fontAlignY=65&animation=fadeIn" width="100%" />
-
-- **Oracle Cloud Infrastructure AI Certified Foundation Associate** (2023)
-- **Generative AI Fundamentals with Google Cloud** · Udacity
-- **Certified Campus Ambassador** · IIT Delhi, IIT Guwahati & IIT Roorkee
-- **Certified Ethical Hacking Workshop** · IIT Hyderabad
-- **Chief Editor** · Rotaract Club of INFO Institute of Engineering
-- **Design Lead** · Google Developer Group (2023–2024)
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,5&height=50&text=Research&fontSize=22&fontColor=ffffff&fontAlign=5&fontAlignY=65&animation=fadeIn" width="100%" />
-
-**Enhancing Network Security Using an Ensemble Deep Voting Classifier for Intrusion Detection**
-- Under review at SSEC Conference (2025)
-- Co-authored with INFO Institute of Engineering Faculty
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,5&height=50&text=Languages&fontSize=22&fontColor=ffffff&fontAlign=5&fontAlignY=65&animation=fadeIn" width="100%" />
-
-Malayalam *(Native)* · English *(Fluent)* · Tamil *(Conversational)* · Hindi *(Conversational)*
-
-<br/>
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=AswinRaj1123&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-<a href="https://github.com/AswinRaj1123?tab=followers"><img src="https://img.shields.io/github/followers/AswinRaj1123?label=Followers&style=social" alt="GitHub Followers" /></a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,5,30&height=120&section=footer&animation=fadeIn" width="100%" />
-
-</div>
+<p align="center"><sub>Aswin Raj · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=aswinraj1123">GitSkins</a></sub></p>
